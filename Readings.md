@@ -1,4 +1,4 @@
-### Kaggle
+### Kaggle Tutorials
 
 - [My Standard Work for every new competition](https://www.kaggle.com/general/19959#post113888)
 - [Strategy for top 25 score](https://www.kaggle.com/c/otto-group-product-classification-challenge/discussion/14315#79330)
@@ -13,3 +13,8 @@
 - [
 Wolpert '92: Stacked Generalization](https://www.researchgate.net/publication/222467943_Stacked_Generalization)
 - [Breiman '94: Bagging Predictors](http://statistics.berkeley.edu/sites/default/files/tech-reports/421.pdf)
+
+### Feature Selection
+
+- [Python library for Feature Selection](http://featureselection.asu.edu/index.php)
+- [Boruta]()
